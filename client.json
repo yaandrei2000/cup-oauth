@@ -1,0 +1,17 @@
+{
+  "client_id": "https://yaandrei2000.github.io/cup-oauth/client.json",
+  "client_name": "ЦУП — студия YouTube-автора",
+  "client_uri": "https://yaandrei2000.github.io/cup-oauth/",
+  "redirect_uris": [
+    "http://127.0.0.1:47613/oauth/callback",
+    "http://127.0.0.1:47614/oauth/callback",
+    "http://127.0.0.1:47615/oauth/callback",
+    "http://localhost:47613/oauth/callback",
+    "http://localhost:47614/oauth/callback",
+    "http://localhost:47615/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
